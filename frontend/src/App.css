@@ -1,0 +1,7 @@
+.shell { max-width: 760px; margin: 48px auto; padding: 0 20px; font-family: system-ui, sans-serif; }
+h1 { margin-bottom: 4px; }
+.sub { color: #666; margin-top: 0; }
+.card { border: 1px solid #ddd; border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+.card h2 { font-size: 1rem; margin: 0 0 8px; }
+.status.up { color: #1a7f37; } .status.down { color: #c0392b; }
+.muted { color: #888; }
